@@ -1894,7 +1894,12 @@ h1 em, h2 em, h3 em, .cta-line em{ font-style:normal; color:var(--red); }
   width:max-content;
   animation:partnerMarquee 120s linear infinite;
 }
-.partner-marquee:hover .partner-marquee-track{ animation-play-state:paused; }
+.partner-marquee:hover .partner-marquee-track,
+.partner-marquee:focus-within .partner-marquee-track{ animation-play-state:paused; }
+@media (prefers-reduced-motion: reduce){
+  #universities .partner-marquee-track{ animation:none; }
+}
+#universities .partner-marquee-track{ animation-duration:180s; }
 .partner-chip{
   flex:0 0 auto;
   background:transparent;
@@ -2257,6 +2262,10 @@ body.partners-modal-open{ overflow:hidden; }
   .partner-chip{ padding:4px 8px; }
   .partner-chip img{ width:150px; height:52px; }
   .partner-marquee-track{ gap:8px; animation-duration:100s; }
+}
+#universities .partner-chip img,
+#regOverlay .reg-partner-marquee .partner-chip img{
+  max-width:none;
 }
 
 /* ============================================================
@@ -5221,10 +5230,10 @@ footer{
     padding: 4px;
   }
   #universities .partner-chip img{
-    width: auto !important;
-    height: auto !important;
-    max-height: 34px;
-    max-width: 110px;
+    width: 148px !important;
+    height: 52px !important;
+    max-width: none;
+    max-height: none;
     object-fit: contain;
   }
 
@@ -6429,100 +6438,87 @@ footer{
       <p>Get clear answers on courses, fees, scholarships, admissions, placements and campus life.</p>
     </div>
     <div class="partner-marquee reveal" aria-label="Partner universities">
-<div class="partner-marquee-track">
-        <div class="partner-chip">
-          <a class="partner-logo-link" href="https://www.snpsu.edu.in" target="_blank" rel="noopener noreferrer" aria-label="Visit Sapthagiri NPS University website">
-            <img src="sapthagiri-logo.png" alt="Sapthagiri NPS University">
-          </a>
-        </div>
-        <div class="partner-chip"><img src="shiv-nadar-logo.svg" alt="Shiv Nadar University"></div>
-        <div class="partner-chip">
-          <a class="partner-logo-link" href="https://rvu.edu.in/" target="_blank" rel="noopener noreferrer" aria-label="Visit RV University website">
-            <img src="rv-university-logo.png" alt="RV University">
-          </a>
-        </div>
-        <div class="partner-chip"><img src="upgrad-logo.png" alt="upGrad"></div>
-        <div class="partner-chip"><img src="manipal-malaysia-logo.png" alt="Manipal University College Malaysia"></div>
-        <div class="partner-chip"><img src="allen-logo.png" alt="Allen Career Institute"></div>
-        <div class="partner-chip"><img src="manipal-academy-logo.png" alt="Manipal Academy of Higher Education"></div>
-        <div class="partner-chip"><img src="alliance-logo.png" alt="Alliance University"></div>
-        <div class="partner-chip">
-          <a class="partner-logo-link" href="https://dsu.edu.in/" target="_blank" rel="noopener noreferrer" aria-label="Visit Dayananda Sagar University website">
-            <img src="dsu-logo.png" alt="Dayananda Sagar University">
-          </a>
-        </div>
-        <div class="partner-chip"><img src="ramaiah-logo.png" alt="Ramaiah University of Applied Sciences"></div>
-        <div class="partner-chip"><img src="amity-logo.png" alt="Amity Bangalore"></div>
-        <div class="partner-chip"><img src="amrita-logo.png" alt="Amrita University"></div>
-        <div class="partner-chip"><img src="bits-dubai-logo.png" alt="BITS Pilani Dubai"></div>
-        <div class="partner-chip"><img src="bits-law-logo.png" alt="BITS Law School"></div>
-        <div class="partner-chip"><img src="east-point-logo.png" alt="East Point Group of Institutions"></div>
-        <div class="partner-chip"><img src="eimr-logo.png" alt="EIMR Business School"></div>
-        <div class="partner-chip"><img src="vit-logo.png" alt="Vellore Institute of Technology"></div>
-        <div class="partner-chip"><img src="reva-logo.png" alt="REVA University"></div>
-        <div class="partner-chip"><img src="pes-logo.png" alt="PES University"></div>
-        <div class="partner-chip"><img src="nitte-logo.png" alt="Nitte"></div>
-        <div class="partner-chip"><img src="krupanidhi-logo.png" alt="Krupanidhi"></div>
-        <div class="partner-chip"><img src="op-jindal-logo.png" alt="OP Jindal Global University"></div>
-        <div class="partner-chip"><img src="trisha-logo.png" alt="Trisha Classes"></div>
-        <div class="partner-chip"><img src="vidyashilp-logo.png" alt="Vidyashilp University"></div>
-        <div class="partner-chip"><img src="buddy4study-logo.png" alt="Buddy4Study"></div>
-        <div class="partner-chip"><img src="don-bosco-logo.png" alt="Don Bosco Institute of Technology"></div>
-        <div class="partner-chip"><img src="surana-logo.png" alt="Surana College Autonomous"></div>
-        <div class="partner-chip"><img src="amc-logo.png" alt="AMC Education"></div>
-        <div class="partner-chip"><img src="bkc-logo.png" alt="Bhonsale Knowledge City"></div>
-        <div class="partner-chip"><img src="cmr-logo.png" alt="CMR University"></div>
-        <div class="partner-chip"><img src="ibmr-logo.png" alt="IBMR Group of Institutions"></div>
-        <div class="partner-chip"><img src="mit-vpu-logo.png" alt="MIT Vishwaprayaag University"></div>
-        <!-- duplicate for seamless loop -->
-        <div class="partner-chip" aria-hidden="true">
-          <a class="partner-logo-link" href="https://www.snpsu.edu.in" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
-            <img src="sapthagiri-logo.png" alt="">
-          </a>
-        </div>
-        <div class="partner-chip" aria-hidden="true"><img src="shiv-nadar-logo.svg" alt=""></div>
-        <div class="partner-chip" aria-hidden="true">
-          <a class="partner-logo-link" href="https://rvu.edu.in/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
-            <img src="rv-university-logo.png" alt="">
-          </a>
-        </div>
-        <div class="partner-chip" aria-hidden="true"><img src="upgrad-logo.png" alt=""></div>
-        <div class="partner-chip" aria-hidden="true"><img src="manipal-malaysia-logo.png" alt=""></div>
-        <div class="partner-chip" aria-hidden="true"><img src="allen-logo.png" alt=""></div>
-        <div class="partner-chip" aria-hidden="true"><img src="manipal-academy-logo.png" alt=""></div>
-        <div class="partner-chip" aria-hidden="true"><img src="alliance-logo.png" alt=""></div>
-        <div class="partner-chip" aria-hidden="true">
-          <a class="partner-logo-link" href="https://dsu.edu.in/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
-            <img src="dsu-logo.png" alt="">
-          </a>
-        </div>
-        <div class="partner-chip" aria-hidden="true"><img src="ramaiah-logo.png" alt=""></div>
-        <div class="partner-chip" aria-hidden="true"><img src="amity-logo.png" alt=""></div>
-        <div class="partner-chip" aria-hidden="true"><img src="amrita-logo.png" alt=""></div>
-        <div class="partner-chip" aria-hidden="true"><img src="bits-dubai-logo.png" alt=""></div>
-        <div class="partner-chip" aria-hidden="true"><img src="bits-law-logo.png" alt=""></div>
-        <div class="partner-chip" aria-hidden="true"><img src="east-point-logo.png" alt=""></div>
-        <div class="partner-chip" aria-hidden="true"><img src="eimr-logo.png" alt=""></div>
-        <div class="partner-chip" aria-hidden="true"><img src="vit-logo.png" alt=""></div>
-        <div class="partner-chip" aria-hidden="true"><img src="reva-logo.png" alt=""></div>
-        <div class="partner-chip" aria-hidden="true"><img src="pes-logo.png" alt=""></div>
-        <div class="partner-chip" aria-hidden="true"><img src="nitte-logo.png" alt=""></div>
-        <div class="partner-chip" aria-hidden="true"><img src="krupanidhi-logo.png" alt=""></div>
-        <div class="partner-chip" aria-hidden="true"><img src="op-jindal-logo.png" alt=""></div>
-        <div class="partner-chip" aria-hidden="true"><img src="trisha-logo.png" alt=""></div>
-        <div class="partner-chip" aria-hidden="true"><img src="vidyashilp-logo.png" alt=""></div>
-        <div class="partner-chip" aria-hidden="true"><img src="buddy4study-logo.png" alt=""></div>
-        <div class="partner-chip" aria-hidden="true"><img src="don-bosco-logo.png" alt=""></div>
-        <div class="partner-chip" aria-hidden="true"><img src="surana-logo.png" alt=""></div>
-        <div class="partner-chip" aria-hidden="true"><img src="amc-logo.png" alt=""></div>
-        <div class="partner-chip" aria-hidden="true"><img src="bkc-logo.png" alt=""></div>
-        <div class="partner-chip" aria-hidden="true"><img src="cmr-logo.png" alt=""></div>
-        <div class="partner-chip" aria-hidden="true"><img src="ibmr-logo.png" alt=""></div>
-        <div class="partner-chip" aria-hidden="true"><img src="mit-vpu-logo.png" alt=""></div>
-      </div>
+      <div class="partner-marquee-track" id="universityPartnerTrack"></div>
     </div>
   </div>
 </section>
+<script>
+(function(){
+  var partners = [
+    {id:"alliance", name:"Alliance University", category:"Knowledge Partner (Gold)", logo:"img/partners/confirmed/alliance-university.jpg", url:"https://www.alliance.edu.in/"},
+    {id:"amity", name:"Amity University", category:"Stall Partner", logo:"img/partners/confirmed/amity-university.jpg", url:"https://www.amity.edu/bengaluru/"},
+    {id:"amrita", name:"Amrita Vishwa Vidyapeetham", category:"Education Partner", logo:"img/partners/confirmed/amrita-vishwa-vidyapeetham.jpg", url:"https://aeee.amrita.edu"},
+    {id:"aifd", name:"Army Institute of Fashion and Design", category:"Stall Partner", logo:"img/partners/confirmed/army-institute-fashion-design.png", url:"https://www.aifd.edu.in/"},
+    {id:"bits-dubai", name:"BITS Pilani Dubai Campus", category:"Stall Partner", logo:"img/partners/confirmed/bits-pilani-dubai.png", url:"https://www.bitspilanidubai.ae/"},
+    {id:"bms", name:"BMS Group of Institutions", category:"Knowledge Partner (Gold)", logo:"img/partners/confirmed/bms-group.png", url:"https://bmscollege.ac.in/"},
+    {id:"buddy4study", name:"Buddy4Study", category:"Scholarship Partner", logo:"img/partners/confirmed/buddy4study.png", url:"https://www.buddy4study.com/"},
+    {id:"clatutor", name:"CLATutor", category:"Stall Partner", logo:"img/partners/confirmed/clatutor.png", url:"https://www.clatutor.com/"},
+    {id:"cmr", name:"CMR University", category:"Education Partner", logo:"img/partners/confirmed/cmr-university.png", url:"https://cmr.edu.in/"},
+    {id:"dsu", name:"Dayananda Sagar University", category:"Co-Presenting Partner", logo:"dsu-logo.png", url:"https://dsu.edu.in/"},
+    {id:"don-bosco", name:"Don Bosco Group of Institutions", category:"Education Partner", logo:"img/partners/confirmed/don-bosco.png", url:"https://dbit.edu.in/"},
+    {id:"dsatm", name:"DSATM", category:"Stall Partner", logo:"img/partners/confirmed/dsatm.png", url:"https://dsatm.edu.in/"},
+    {id:"east-point", name:"East Point", category:"Knowledge Partner (Gold)", logo:"img/partners/confirmed/east-point.jpg", url:"https://www.eastpoint.ac.in/"},
+    {id:"eimr", name:"EIMR", category:"Knowledge Partner (Gold)", logo:"img/partners/confirmed/eimr.png", url:"https://eimrglobal.org/"},
+    {id:"flame", name:"FLAME University", category:"Stall Partner", logo:"img/partners/confirmed/flame-university.png", url:"https://www.flame.edu.in/"},
+    {id:"ies", name:"IES", category:"In association with", logo:"img/partners/confirmed/ies.png", url:"https://www.iesonline.co.in/"},
+    {id:"isme", name:"ISME", category:"Stall Partner", logo:"img/partners/confirmed/isme.png", url:"https://www.isme.in/"},
+    {id:"jain", name:"Jain University", category:"University Partner", logo:"img/partners/confirmed/jain-university.png", url:"https://www.jainuniversity.ac.in/"},
+    {id:"kalvium", name:"Kalvium", category:"Stall Partner", logo:"img/partners/confirmed/kalvium.png", url:"https://www.kalvium.com/"},
+    {id:"krupanidhi", name:"Krupanidhi", category:"Stall Partner", logo:"img/partners/confirmed/krupanidhi.png", url:"https://www.krupanidhi.edu.in/"},
+    {id:"nitte", name:"Nitte University", category:"Stall Partner", logo:"img/partners/confirmed/nitte-university.png", url:"https://nitte.edu.in/"},
+    {id:"jgu", name:"O.P. Jindal Global University", category:"Stall Partner", logo:"img/partners/confirmed/op-jindal-global-university.png", url:"https://jgu.edu.in/"},
+    {id:"parul", name:"Parul University", category:"Knowledge Partner (Gold)", logo:"img/partners/confirmed/parul-university.png", url:"https://www.paruluniversity.ac.in/"},
+    {id:"pes", name:"PES University", category:"Education Partner", logo:"img/partners/confirmed/pes-university.png", url:"https://pes.edu/"},
+    {id:"polaris", name:"Polaris School of Technology", category:"Knowledge Partner (Gold)", logo:"img/partners/confirmed/polaris-school.png", url:"https://polariscampus.com/"},
+    {id:"quad", name:"Quad AI", category:"New-Age Education Partner", logo:"img/partners/confirmed/quad-ai.png", url:"https://www.quadcse.com/"},
+    {id:"ramaiah", name:"Ramaiah University", category:"University Partner", logo:"img/partners/confirmed/ramaiah-university.jpg", url:"https://www.msruas.ac.in/"},
+    {id:"reva", name:"REVA University", category:"University Partner", logo:"img/partners/confirmed/reva-university.png", url:"https://www.reva.edu.in/"},
+    {id:"rv", name:"RV University", category:"Website sponsor", logo:"rv-university-logo.png", url:"https://rvu.edu.in/"},
+    {id:"sapthagiri", name:"Sapthagiri NPS University", category:"Presenting Partner", logo:"img/partners/confirmed/sapthagiri-nps-university.png", url:"https://www.snpsu.edu.in/"},
+    {id:"sheshadripuram", name:"Sheshadripuram", category:"Stall Partner", logo:"img/partners/confirmed/sheshadripuram.png", url:"https://www.set.edu.in/"},
+    {id:"tc-global", name:"TC Global", category:"Stall Partner", logo:"img/partners/confirmed/tc-global.png", url:"https://www.thechopras.com/"}
+  ];
+  var track = document.getElementById("universityPartnerTrack");
+  if(!track) return;
+  function chip(partner, hidden){
+    var wrap = document.createElement("div");
+    wrap.className = "partner-chip";
+    if(hidden) wrap.setAttribute("aria-hidden", "true");
+    var link = document.createElement("a");
+    link.className = "partner-logo-link allow-external";
+    link.href = partner.url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    if(hidden){ link.tabIndex = -1; link.setAttribute("aria-hidden", "true"); }
+    else link.setAttribute("aria-label", "Visit " + partner.name + " website");
+    var img = document.createElement("img");
+    img.src = partner.logo;
+    img.alt = hidden ? "" : partner.name;
+    link.appendChild(img);
+    wrap.appendChild(link);
+    return wrap;
+  }
+  partners.forEach(function(partner){ track.appendChild(chip(partner, false)); });
+  partners.forEach(function(partner){ track.appendChild(chip(partner, true)); });
+
+  function fillTrack(trackEl, list){
+    if(!trackEl) return;
+    list.forEach(function(partner){ trackEl.appendChild(chip(partner, false)); });
+    list.forEach(function(partner){ trackEl.appendChild(chip(partner, true)); });
+  }
+  function renderOtherPartners(){
+    var others = partners.filter(function(partner){
+      return partner.id !== "sapthagiri" && partner.id !== "dsu" && partner.id !== "rv";
+    });
+    var mid = Math.ceil(others.length / 2);
+    fillTrack(document.getElementById("regOtherPartnersRowA"), others.slice(0, mid));
+    fillTrack(document.getElementById("regOtherPartnersRowB"), others.slice(mid));
+    fillTrack(document.getElementById("regOtherPartnersStrip"), others);
+  }
+  if(document.readyState === "loading") document.addEventListener("DOMContentLoaded", renderOtherPartners);
+  else renderOtherPartners();
+})();
+</script>
 
 <!-- ============================================================
      ONE PLATFORM  -  audience paths
@@ -7046,8 +7042,8 @@ footer{
           <span class="partners-tier-label">Presenting Partner</span>
           <div class="partners-logo-grid">
             <div class="partners-logo-tile">
-              <a class="partner-logo-link" href="https://www.snpsu.edu.in" target="_blank" rel="noopener noreferrer" aria-label="Visit Sapthagiri NPS University website">
-                <img src="sapthagiri-logo.png" alt="Sapthagiri NPS University">
+              <a class="partner-logo-link allow-external" href="https://www.snpsu.edu.in" target="_blank" rel="noopener noreferrer" aria-label="Visit Sapthagiri NPS University website">
+                <img src="img/partners/confirmed/sapthagiri-nps-university.png" alt="Sapthagiri NPS University">
               </a>
             </div>
           </div>
@@ -7058,12 +7054,12 @@ footer{
           <span class="partners-tier-label">Co-Presenting Partners</span>
           <div class="partners-logo-grid partners-logo-grid--duo">
             <div class="partners-logo-tile">
-              <a class="partner-logo-link" href="https://dsu.edu.in/" target="_blank" rel="noopener noreferrer" aria-label="Visit Dayananda Sagar University website">
+              <a class="partner-logo-link allow-external" href="https://dsu.edu.in/" target="_blank" rel="noopener noreferrer" aria-label="Visit Dayananda Sagar University website">
                 <img src="dsu-logo.png" alt="Dayananda Sagar University">
               </a>
             </div>
             <div class="partners-logo-tile">
-              <a class="partner-logo-link" href="https://rvu.edu.in/" target="_blank" rel="noopener noreferrer" aria-label="Visit RV University website">
+              <a class="partner-logo-link allow-external" href="https://rvu.edu.in/" target="_blank" rel="noopener noreferrer" aria-label="Visit RV University website">
                 <img src="rv-university-logo.png" alt="RV University">
               </a>
             </div>
@@ -7076,76 +7072,10 @@ footer{
       <p class="reg-partners-marquee-label">Our other partners</p>
       <div class="reg-partner-marquee-dual">
         <div class="partner-marquee reg-partner-marquee">
-          <div class="partner-marquee-track">
-            <div class="partner-chip"><img src="upgrad-logo.png" alt="UpGrad"></div>
-            <div class="partner-chip"><img src="img/partners/American-university.png" alt="American University of Antigua"></div>
-            <div class="partner-chip"><img src="manipal-malaysia-logo.png" alt="Manipal University College Malaysia"></div>
-            <div class="partner-chip"><img src="allen-logo.png" alt="Allen"></div>
-            <div class="partner-chip"><img src="img/partners/careerkaffe.jpg" alt="Career Kaffe"></div>
-            <div class="partner-chip"><img src="alliance-logo.png" alt="Alliance University"></div>
-            <div class="partner-chip"><img src="dsu-logo.png" alt="Dayananda Sagar University"></div>
-            <div class="partner-chip"><img src="ramaiah-logo.png" alt="Ramaiah University of Applied Sciences"></div>
-            <div class="partner-chip"><img src="reva-logo.png" alt="REVA University"></div>
-            <div class="partner-chip"><img src="shiv-nadar-logo.svg" alt="Shiv Nadar University"></div>
-            <div class="partner-chip"><img src="vit-logo.png" alt="Vellore Institute of Technology"></div>
-            <div class="partner-chip"><img src="bits-dubai-logo.png" alt="BITS Dubai"></div>
-            <div class="partner-chip"><img src="bits-law-logo.png" alt="BITS Pilani Law School"></div>
-            <div class="partner-chip"><img src="east-point-logo.png" alt="East Point"></div>
-            <div class="partner-chip"><img src="eimr-logo.png" alt="EIMR"></div>
-            <div class="partner-chip"><img src="manipal-academy-logo.png" alt="Manipal Academy of Higher Education"></div>
-            <div class="partner-chip" aria-hidden="true"><img src="upgrad-logo.png" alt=""></div>
-            <div class="partner-chip" aria-hidden="true"><img src="img/partners/American-university.png" alt=""></div>
-            <div class="partner-chip" aria-hidden="true"><img src="manipal-malaysia-logo.png" alt=""></div>
-            <div class="partner-chip" aria-hidden="true"><img src="allen-logo.png" alt=""></div>
-            <div class="partner-chip" aria-hidden="true"><img src="img/partners/careerkaffe.jpg" alt=""></div>
-            <div class="partner-chip" aria-hidden="true"><img src="alliance-logo.png" alt=""></div>
-            <div class="partner-chip" aria-hidden="true"><img src="dsu-logo.png" alt=""></div>
-            <div class="partner-chip" aria-hidden="true"><img src="ramaiah-logo.png" alt=""></div>
-            <div class="partner-chip" aria-hidden="true"><img src="reva-logo.png" alt=""></div>
-            <div class="partner-chip" aria-hidden="true"><img src="shiv-nadar-logo.svg" alt=""></div>
-            <div class="partner-chip" aria-hidden="true"><img src="vit-logo.png" alt=""></div>
-            <div class="partner-chip" aria-hidden="true"><img src="bits-dubai-logo.png" alt=""></div>
-            <div class="partner-chip" aria-hidden="true"><img src="bits-law-logo.png" alt=""></div>
-            <div class="partner-chip" aria-hidden="true"><img src="east-point-logo.png" alt=""></div>
-            <div class="partner-chip" aria-hidden="true"><img src="eimr-logo.png" alt=""></div>
-            <div class="partner-chip" aria-hidden="true"><img src="manipal-academy-logo.png" alt=""></div>
-          </div>
+          <div class="partner-marquee-track" id="regOtherPartnersRowA"></div>
         </div>
         <div class="partner-marquee reg-partner-marquee reg-partner-marquee--reverse">
-          <div class="partner-marquee-track">
-            <div class="partner-chip"><img src="op-jindal-logo.png" alt="OP Jindal Global University"></div>
-            <div class="partner-chip"><img src="trisha-logo.png" alt="Trisha Classes"></div>
-            <div class="partner-chip"><img src="vidyashilp-logo.png" alt="Vidhyashilp"></div>
-            <div class="partner-chip"><img src="amrita-logo.png" alt="Amrita University"></div>
-            <div class="partner-chip"><img src="buddy4study-logo.png" alt="Buddy4Study"></div>
-            <div class="partner-chip"><img src="don-bosco-logo.png" alt="Don Bosco"></div>
-            <div class="partner-chip"><img src="pes-logo.png" alt="PES"></div>
-            <div class="partner-chip"><img src="surana-logo.png" alt="Surana College Autonomous"></div>
-            <div class="partner-chip"><img src="amc-logo.png" alt="AMC"></div>
-            <div class="partner-chip"><img src="amity-logo.png" alt="Amity Bangalore"></div>
-            <div class="partner-chip"><img src="bkc-logo.png" alt="BKC Yeswant Rao"></div>
-            <div class="partner-chip"><img src="cmr-logo.png" alt="CMR"></div>
-            <div class="partner-chip"><img src="ibmr-logo.png" alt="IBMR"></div>
-            <div class="partner-chip"><img src="krupanidhi-logo.png" alt="Krupanidhi"></div>
-            <div class="partner-chip"><img src="mit-vpu-logo.png" alt="MIT VPU"></div>
-            <div class="partner-chip"><img src="nitte-logo.png" alt="Nitte"></div>
-            <div class="partner-chip" aria-hidden="true"><img src="op-jindal-logo.png" alt=""></div>
-            <div class="partner-chip" aria-hidden="true"><img src="trisha-logo.png" alt=""></div>
-            <div class="partner-chip" aria-hidden="true"><img src="vidyashilp-logo.png" alt=""></div>
-            <div class="partner-chip" aria-hidden="true"><img src="amrita-logo.png" alt=""></div>
-            <div class="partner-chip" aria-hidden="true"><img src="buddy4study-logo.png" alt=""></div>
-            <div class="partner-chip" aria-hidden="true"><img src="don-bosco-logo.png" alt=""></div>
-            <div class="partner-chip" aria-hidden="true"><img src="pes-logo.png" alt=""></div>
-            <div class="partner-chip" aria-hidden="true"><img src="surana-logo.png" alt=""></div>
-            <div class="partner-chip" aria-hidden="true"><img src="amc-logo.png" alt=""></div>
-            <div class="partner-chip" aria-hidden="true"><img src="amity-logo.png" alt=""></div>
-            <div class="partner-chip" aria-hidden="true"><img src="bkc-logo.png" alt=""></div>
-            <div class="partner-chip" aria-hidden="true"><img src="cmr-logo.png" alt=""></div>
-            <div class="partner-chip" aria-hidden="true"><img src="ibmr-logo.png" alt=""></div>
-            <div class="partner-chip" aria-hidden="true"><img src="krupanidhi-logo.png" alt=""></div>
-            <div class="partner-chip" aria-hidden="true"><img src="mit-vpu-logo.png" alt=""></div>
-            <div class="partner-chip" aria-hidden="true"><img src="nitte-logo.png" alt=""></div>
-          </div>
+          <div class="partner-marquee-track" id="regOtherPartnersRowB"></div>
         </div>
       </div>
     </div>
@@ -7154,72 +7084,7 @@ footer{
     <div class="reg-partners-marquee reg-partners-marquee--strip" aria-label="More event partners">
       <p class="reg-partners-marquee-label">Our other partners</p>
       <div class="partner-marquee reg-partner-marquee">
-        <div class="partner-marquee-track">
-          <div class="partner-chip"><img src="upgrad-logo.png" alt="UpGrad"></div>
-          <div class="partner-chip"><img src="img/partners/American-university.png" alt="American University of Antigua"></div>
-          <div class="partner-chip"><img src="manipal-malaysia-logo.png" alt="Manipal University College Malaysia"></div>
-          <div class="partner-chip"><img src="allen-logo.png" alt="Allen"></div>
-          <div class="partner-chip"><img src="img/partners/careerkaffe.jpg" alt="Career Kaffe"></div>
-          <div class="partner-chip"><img src="alliance-logo.png" alt="Alliance University"></div>
-          <div class="partner-chip"><img src="dsu-logo.png" alt="Dayananda Sagar University"></div>
-          <div class="partner-chip"><img src="ramaiah-logo.png" alt="Ramaiah University of Applied Sciences"></div>
-          <div class="partner-chip"><img src="reva-logo.png" alt="REVA University"></div>
-          <div class="partner-chip"><img src="shiv-nadar-logo.svg" alt="Shiv Nadar University"></div>
-          <div class="partner-chip"><img src="vit-logo.png" alt="Vellore Institute of Technology"></div>
-          <div class="partner-chip"><img src="bits-dubai-logo.png" alt="BITS Dubai"></div>
-          <div class="partner-chip"><img src="bits-law-logo.png" alt="BITS Pilani Law School"></div>
-          <div class="partner-chip"><img src="east-point-logo.png" alt="East Point"></div>
-          <div class="partner-chip"><img src="eimr-logo.png" alt="EIMR"></div>
-          <div class="partner-chip"><img src="manipal-academy-logo.png" alt="Manipal Academy of Higher Education"></div>
-          <div class="partner-chip"><img src="op-jindal-logo.png" alt="OP Jindal Global University"></div>
-          <div class="partner-chip"><img src="trisha-logo.png" alt="Trisha Classes"></div>
-          <div class="partner-chip"><img src="vidyashilp-logo.png" alt="Vidhyashilp"></div>
-          <div class="partner-chip"><img src="amrita-logo.png" alt="Amrita University"></div>
-          <div class="partner-chip"><img src="buddy4study-logo.png" alt="Buddy4Study"></div>
-          <div class="partner-chip"><img src="don-bosco-logo.png" alt="Don Bosco"></div>
-          <div class="partner-chip"><img src="pes-logo.png" alt="PES"></div>
-          <div class="partner-chip"><img src="surana-logo.png" alt="Surana College Autonomous"></div>
-          <div class="partner-chip"><img src="amc-logo.png" alt="AMC"></div>
-          <div class="partner-chip"><img src="amity-logo.png" alt="Amity Bangalore"></div>
-          <div class="partner-chip"><img src="bkc-logo.png" alt="BKC Yeswant Rao"></div>
-          <div class="partner-chip"><img src="cmr-logo.png" alt="CMR"></div>
-          <div class="partner-chip"><img src="ibmr-logo.png" alt="IBMR"></div>
-          <div class="partner-chip"><img src="krupanidhi-logo.png" alt="Krupanidhi"></div>
-          <div class="partner-chip"><img src="mit-vpu-logo.png" alt="MIT VPU"></div>
-          <div class="partner-chip"><img src="nitte-logo.png" alt="Nitte"></div>
-          <div class="partner-chip" aria-hidden="true"><img src="upgrad-logo.png" alt=""></div>
-          <div class="partner-chip" aria-hidden="true"><img src="img/partners/American-university.png" alt=""></div>
-          <div class="partner-chip" aria-hidden="true"><img src="manipal-malaysia-logo.png" alt=""></div>
-          <div class="partner-chip" aria-hidden="true"><img src="allen-logo.png" alt=""></div>
-          <div class="partner-chip" aria-hidden="true"><img src="img/partners/careerkaffe.jpg" alt=""></div>
-          <div class="partner-chip" aria-hidden="true"><img src="alliance-logo.png" alt=""></div>
-          <div class="partner-chip" aria-hidden="true"><img src="dsu-logo.png" alt=""></div>
-          <div class="partner-chip" aria-hidden="true"><img src="ramaiah-logo.png" alt=""></div>
-          <div class="partner-chip" aria-hidden="true"><img src="reva-logo.png" alt=""></div>
-          <div class="partner-chip" aria-hidden="true"><img src="shiv-nadar-logo.svg" alt=""></div>
-          <div class="partner-chip" aria-hidden="true"><img src="vit-logo.png" alt=""></div>
-          <div class="partner-chip" aria-hidden="true"><img src="bits-dubai-logo.png" alt=""></div>
-          <div class="partner-chip" aria-hidden="true"><img src="bits-law-logo.png" alt=""></div>
-          <div class="partner-chip" aria-hidden="true"><img src="east-point-logo.png" alt=""></div>
-          <div class="partner-chip" aria-hidden="true"><img src="eimr-logo.png" alt=""></div>
-          <div class="partner-chip" aria-hidden="true"><img src="manipal-academy-logo.png" alt=""></div>
-          <div class="partner-chip" aria-hidden="true"><img src="op-jindal-logo.png" alt=""></div>
-          <div class="partner-chip" aria-hidden="true"><img src="trisha-logo.png" alt=""></div>
-          <div class="partner-chip" aria-hidden="true"><img src="vidyashilp-logo.png" alt=""></div>
-          <div class="partner-chip" aria-hidden="true"><img src="amrita-logo.png" alt=""></div>
-          <div class="partner-chip" aria-hidden="true"><img src="buddy4study-logo.png" alt=""></div>
-          <div class="partner-chip" aria-hidden="true"><img src="don-bosco-logo.png" alt=""></div>
-          <div class="partner-chip" aria-hidden="true"><img src="pes-logo.png" alt=""></div>
-          <div class="partner-chip" aria-hidden="true"><img src="surana-logo.png" alt=""></div>
-          <div class="partner-chip" aria-hidden="true"><img src="amc-logo.png" alt=""></div>
-          <div class="partner-chip" aria-hidden="true"><img src="amity-logo.png" alt=""></div>
-          <div class="partner-chip" aria-hidden="true"><img src="bkc-logo.png" alt=""></div>
-          <div class="partner-chip" aria-hidden="true"><img src="cmr-logo.png" alt=""></div>
-          <div class="partner-chip" aria-hidden="true"><img src="ibmr-logo.png" alt=""></div>
-          <div class="partner-chip" aria-hidden="true"><img src="krupanidhi-logo.png" alt=""></div>
-          <div class="partner-chip" aria-hidden="true"><img src="mit-vpu-logo.png" alt=""></div>
-          <div class="partner-chip" aria-hidden="true"><img src="nitte-logo.png" alt=""></div>
-        </div>
+        <div class="partner-marquee-track" id="regOtherPartnersStrip"></div>
       </div>
     </div>
 
@@ -7551,7 +7416,7 @@ footer{
   /* ---- Prototype mode: disable outbound navigation on every button/link ---- */
   /* In-page anchors (#about, #partner, #top, etc.) still smooth-scroll normally. */
   /* WhatsApp links are excluded  -  those should genuinely open the chat. */
-  document.querySelectorAll('a[href^="http"]:not([href*="whatsapp.com"]):not([href*="wa.me"]):not(.allow-external), a[href^="mailto:"], a[href^="tel:"], a[href="#"]').forEach(function(a){
+  document.querySelectorAll('a[href^="http"]:not([href*="whatsapp.com"]):not([href*="wa.me"]):not(.allow-external):not(.partner-logo-link), a[href^="mailto:"], a[href^="tel:"], a[href="#"]').forEach(function(a){
     a.addEventListener('click', function(e){ e.preventDefault(); });
   });
 
