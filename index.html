@@ -2143,6 +2143,29 @@ h1 em, h2 em, h3 em, .cta-line em{ font-style:normal; color:var(--red); }
   flex-shrink:0;
   mix-blend-mode:multiply;
 }
+.partners-logo-tile .partner-logo-link,
+.partner-chip .partner-logo-link{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  cursor:pointer;
+  text-decoration:none;
+  color:inherit;
+  line-height:0;
+}
+.partners-logo-tile .partner-logo-link{
+  width:100%;
+  height:100%;
+}
+.partner-chip .partner-logo-link{
+  width:100%;
+}
+.partners-logo-tile .partner-logo-link:focus-visible,
+.partner-chip .partner-logo-link:focus-visible{
+  outline:2px solid var(--red);
+  outline-offset:3px;
+  border-radius:4px;
+}
 
 /* Tier 1  -  Presenting */
 .partners-tier--t1 .partners-logo-grid{
@@ -6407,15 +6430,27 @@ footer{
     </div>
     <div class="partner-marquee reveal" aria-label="Partner universities">
 <div class="partner-marquee-track">
-        <div class="partner-chip"><img src="sapthagiri-logo.png" alt="Sapthagiri University"></div>
+        <div class="partner-chip">
+          <a class="partner-logo-link" href="https://www.snpsu.edu.in" target="_blank" rel="noopener noreferrer" aria-label="Visit Sapthagiri NPS University website">
+            <img src="sapthagiri-logo.png" alt="Sapthagiri NPS University">
+          </a>
+        </div>
         <div class="partner-chip"><img src="shiv-nadar-logo.svg" alt="Shiv Nadar University"></div>
-        <div class="partner-chip"><img src="rv-university-logo.png" alt="RV University"></div>
+        <div class="partner-chip">
+          <a class="partner-logo-link" href="https://rvu.edu.in/" target="_blank" rel="noopener noreferrer" aria-label="Visit RV University website">
+            <img src="rv-university-logo.png" alt="RV University">
+          </a>
+        </div>
         <div class="partner-chip"><img src="upgrad-logo.png" alt="upGrad"></div>
         <div class="partner-chip"><img src="manipal-malaysia-logo.png" alt="Manipal University College Malaysia"></div>
         <div class="partner-chip"><img src="allen-logo.png" alt="Allen Career Institute"></div>
         <div class="partner-chip"><img src="manipal-academy-logo.png" alt="Manipal Academy of Higher Education"></div>
         <div class="partner-chip"><img src="alliance-logo.png" alt="Alliance University"></div>
-        <div class="partner-chip"><img src="dsu-logo.png" alt="Dayananda Sagar University"></div>
+        <div class="partner-chip">
+          <a class="partner-logo-link" href="https://dsu.edu.in/" target="_blank" rel="noopener noreferrer" aria-label="Visit Dayananda Sagar University website">
+            <img src="dsu-logo.png" alt="Dayananda Sagar University">
+          </a>
+        </div>
         <div class="partner-chip"><img src="ramaiah-logo.png" alt="Ramaiah University of Applied Sciences"></div>
         <div class="partner-chip"><img src="amity-logo.png" alt="Amity Bangalore"></div>
         <div class="partner-chip"><img src="amrita-logo.png" alt="Amrita University"></div>
@@ -6440,15 +6475,27 @@ footer{
         <div class="partner-chip"><img src="ibmr-logo.png" alt="IBMR Group of Institutions"></div>
         <div class="partner-chip"><img src="mit-vpu-logo.png" alt="MIT Vishwaprayaag University"></div>
         <!-- duplicate for seamless loop -->
-        <div class="partner-chip" aria-hidden="true"><img src="sapthagiri-logo.png" alt=""></div>
+        <div class="partner-chip" aria-hidden="true">
+          <a class="partner-logo-link" href="https://www.snpsu.edu.in" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+            <img src="sapthagiri-logo.png" alt="">
+          </a>
+        </div>
         <div class="partner-chip" aria-hidden="true"><img src="shiv-nadar-logo.svg" alt=""></div>
-        <div class="partner-chip" aria-hidden="true"><img src="rv-university-logo.png" alt=""></div>
+        <div class="partner-chip" aria-hidden="true">
+          <a class="partner-logo-link" href="https://rvu.edu.in/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+            <img src="rv-university-logo.png" alt="">
+          </a>
+        </div>
         <div class="partner-chip" aria-hidden="true"><img src="upgrad-logo.png" alt=""></div>
         <div class="partner-chip" aria-hidden="true"><img src="manipal-malaysia-logo.png" alt=""></div>
         <div class="partner-chip" aria-hidden="true"><img src="allen-logo.png" alt=""></div>
         <div class="partner-chip" aria-hidden="true"><img src="manipal-academy-logo.png" alt=""></div>
         <div class="partner-chip" aria-hidden="true"><img src="alliance-logo.png" alt=""></div>
-        <div class="partner-chip" aria-hidden="true"><img src="dsu-logo.png" alt=""></div>
+        <div class="partner-chip" aria-hidden="true">
+          <a class="partner-logo-link" href="https://dsu.edu.in/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+            <img src="dsu-logo.png" alt="">
+          </a>
+        </div>
         <div class="partner-chip" aria-hidden="true"><img src="ramaiah-logo.png" alt=""></div>
         <div class="partner-chip" aria-hidden="true"><img src="amity-logo.png" alt=""></div>
         <div class="partner-chip" aria-hidden="true"><img src="amrita-logo.png" alt=""></div>
@@ -6999,7 +7046,9 @@ footer{
           <span class="partners-tier-label">Presenting Partner</span>
           <div class="partners-logo-grid">
             <div class="partners-logo-tile">
-              <img src="sapthagiri-logo.png" alt="Sapthagiri NPS University">
+              <a class="partner-logo-link" href="https://www.snpsu.edu.in" target="_blank" rel="noopener noreferrer" aria-label="Visit Sapthagiri NPS University website">
+                <img src="sapthagiri-logo.png" alt="Sapthagiri NPS University">
+              </a>
             </div>
           </div>
         </div>
@@ -7008,8 +7057,16 @@ footer{
         <div class="partners-tier partners-tier--t2 partners-card partners-card--co" id="tier-copresenting">
           <span class="partners-tier-label">Co-Presenting Partners</span>
           <div class="partners-logo-grid partners-logo-grid--duo">
-            <div class="partners-logo-tile"><img src="icfai-logo.png" alt="ICFAI University"></div>
-            <div class="partners-logo-tile"><img src="rv-university-logo.png" alt="RV University"></div>
+            <div class="partners-logo-tile">
+              <a class="partner-logo-link" href="https://dsu.edu.in/" target="_blank" rel="noopener noreferrer" aria-label="Visit Dayananda Sagar University website">
+                <img src="dsu-logo.png" alt="Dayananda Sagar University">
+              </a>
+            </div>
+            <div class="partners-logo-tile">
+              <a class="partner-logo-link" href="https://rvu.edu.in/" target="_blank" rel="noopener noreferrer" aria-label="Visit RV University website">
+                <img src="rv-university-logo.png" alt="RV University">
+              </a>
+            </div>
           </div>
         </div>
       </div>
