@@ -1461,6 +1461,34 @@ h1 em, h2 em, h3 em, .cta-line em{ font-style:normal; color:var(--red); }
   .exp-media .about-carousel{ min-height:min(52vw,340px); height:340px; }
 }
 
+/* Seminar schedule artwork (responsive picture) */
+#seminar-schedule{
+  background-color:var(--paper);
+  background-image:var(--doodle);
+  background-repeat:repeat;
+  background-size:560px 560px;
+  padding:48px 0 64px;
+}
+.seminar-schedule-figure{
+  margin:0;
+}
+.seminar-schedule-picture{
+  display:block;
+  width:100%;
+  max-width:100%;
+  margin:0 auto;
+  aspect-ratio:1600 / 1577;
+}
+.seminar-schedule-picture img{
+  width:100%;
+  height:auto;
+  display:block;
+}
+@media (max-width:640px){
+  #seminar-schedule{ padding:40px 0 56px; }
+  .seminar-schedule-picture{ aspect-ratio:391 / 1600; }
+}
+
 /* School CTA  -  full-bleed section divider */
 .school-band{
   background:var(--red);
@@ -6111,6 +6139,29 @@ footer{
       </div>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="section" id="seminar-schedule" aria-labelledby="seminar-schedule-art">
+  <div class="wrap">
+    <figure class="seminar-schedule-figure reveal">
+      <picture class="seminar-schedule-picture">
+        <source
+          media="(max-width: 640px)"
+          srcset="img/career-uttsav-2026-seminar-schedule-mobile.webp"
+          type="image/webp"
+          width="391"
+          height="1600">
+        <img
+          id="seminar-schedule-art"
+          src="img/career-uttsav-2026-seminar-schedule-desktop.webp"
+          alt="Career Uttsav Bengaluru 2026 seminar and panel discussion schedule for 19 and 20 December, listing session titles, timings, and halls Audi 1 and Audi 2."
+          width="1600"
+          height="1577"
+          loading="lazy"
+          decoding="async">
+      </picture>
+    </figure>
   </div>
 </section>
 
