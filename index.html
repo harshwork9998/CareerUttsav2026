@@ -1933,7 +1933,7 @@ h1 em, h2 em, h3 em, .cta-line em{ font-style:normal; color:var(--red); }
 @media (prefers-reduced-motion: reduce){
   #universities .partner-marquee-track{ animation:none; }
 }
-#universities .partner-marquee-track{ animation-duration:180s; }
+#universities .partner-marquee-track{ animation-duration:265s; }
 .partner-chip{
   flex:0 0 auto;
   background:transparent;
@@ -1954,6 +1954,13 @@ h1 em, h2 em, h3 em, .cta-line em{ font-style:normal; color:var(--red); }
   object-position:center;
   display:block;
   mix-blend-mode:multiply;
+}
+.partner-chip--light-logo{
+  background:#1B2432;
+  border-radius:12px;
+}
+.partner-chip--light-logo img{
+  mix-blend-mode:normal;
 }
 
 /* ============================================================
@@ -2295,7 +2302,7 @@ body.partners-modal-open{ overflow:hidden; }
 @media (max-width:520px){
   .partner-chip{ padding:4px 8px; }
   .partner-chip img{ width:150px; height:52px; }
-  .partner-marquee-track{ gap:8px; animation-duration:100s; }
+  .partner-marquee-track{ gap:8px; animation-duration:147s; }
 }
 #universities .partner-chip img,
 #regOverlay .reg-partner-marquee .partner-chip img{
@@ -3583,7 +3590,7 @@ select.reg-input{
   flex:0 0 auto;
 }
 #regOverlay .reg-partners-marquee--inline .reg-partner-marquee .partner-marquee-track{
-  animation-duration:70s;
+  animation-duration:106s;
   gap:8px;
 }
 #regOverlay .reg-partners-marquee--inline .reg-partner-marquee--reverse .partner-marquee-track{
@@ -3612,7 +3619,7 @@ select.reg-input{
   mask-image:linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
 }
 #regOverlay .reg-partner-marquee .partner-marquee-track{
-  animation-duration:85s;
+  animation-duration:129s;
   gap:10px;
 }
 #regOverlay .reg-partner-marquee .partner-chip{
@@ -3626,6 +3633,13 @@ select.reg-input{
   width:108px;
   height:38px;
   mix-blend-mode:multiply;
+}
+#regOverlay .reg-partner-marquee .partner-chip.partner-chip--light-logo{
+  background:#1B2432;
+  border-color:transparent;
+}
+#regOverlay .reg-partner-marquee .partner-chip.partner-chip--light-logo img{
+  mix-blend-mode:normal;
 }
 #regOverlay .reg-card--split .reg-main{
   display:flex;
@@ -6502,10 +6516,14 @@ footer{
 <script>
 (function(){
   var partners = [
+    {id:"adarsh", name:"Adarsh Group of Institutions", category:"Stall Partner", logo:"img/partners/confirmed/adarsh-group.jpg", url:"https://www.agieducation.org"},
     {id:"alliance", name:"Alliance University", category:"Knowledge Partner (Gold)", logo:"img/partners/confirmed/alliance-university.jpg", url:"https://www.alliance.edu.in/"},
+    {id:"amc", name:"AMC Engineering College", category:"Stall Partner", logo:"img/partners/confirmed/amc-engineering.png", url:"https://www.amcgroup.edu.in/"},
     {id:"amity", name:"Amity University", category:"Stall Partner", logo:"img/partners/confirmed/amity-university.jpg", url:"https://www.amity.edu/bengaluru/"},
     {id:"amrita", name:"Amrita Vishwa Vidyapeetham", category:"Education Partner", logo:"img/partners/confirmed/amrita-vishwa-vidyapeetham.jpg", url:"https://aeee.amrita.edu"},
     {id:"aifd", name:"Army Institute of Fashion and Design", category:"Stall Partner", logo:"img/partners/confirmed/army-institute-fashion-design.png", url:"https://www.aifd.edu.in/"},
+    {id:"atria", name:"Atria University", category:"Education Partner", logo:"img/partners/confirmed/atria-university.png", url:"https://www.atriauniversity.edu.in/"},
+    {id:"bcu", name:"Bangalore City University", category:"Stall Partner", logo:"img/partners/confirmed/bangalore-city-university.png", url:"https://www.bcu.ac.in/"},
     {id:"bits-dubai", name:"BITS Pilani Dubai Campus", category:"Stall Partner", logo:"img/partners/confirmed/bits-pilani-dubai.png", url:"https://www.bitspilanidubai.ae/"},
     {id:"bms", name:"BMS Group of Institutions", category:"Knowledge Partner (Gold)", logo:"img/partners/confirmed/bms-group.png", url:"https://bmscollege.ac.in/"},
     {id:"buddy4study", name:"Buddy4Study", category:"Scholarship Partner", logo:"img/partners/confirmed/buddy4study.png", url:"https://www.buddy4study.com/"},
@@ -6516,6 +6534,7 @@ footer{
     {id:"dsatm", name:"DSATM", category:"Stall Partner", logo:"img/partners/confirmed/dsatm.png", url:"https://dsatm.edu.in/"},
     {id:"east-point", name:"East Point", category:"Knowledge Partner (Gold)", logo:"img/partners/confirmed/east-point.jpg", url:"https://www.eastpoint.ac.in/"},
     {id:"eimr", name:"EIMR", category:"Knowledge Partner (Gold)", logo:"img/partners/confirmed/eimr-business-school-original.png", url:"https://eimrglobal.org/"},
+    {id:"emversity", name:"Emversity", category:"Education Partner", logo:"img/partners/confirmed/emversity.png", url:"https://emversity.com/"},
     {id:"flame", name:"FLAME University", category:"Stall Partner", logo:"img/partners/confirmed/flame-university.png", url:"https://www.flame.edu.in/"},
     {id:"ies", name:"IES", category:"In association with", logo:"img/partners/confirmed/ies.png", url:"https://www.iesonline.co.in/"},
     {id:"isme", name:"ISME", category:"Stall Partner", logo:"img/partners/confirmed/isme.png", url:"https://www.isme.in/"},
@@ -6527,19 +6546,29 @@ footer{
     {id:"parul", name:"Parul University", category:"Knowledge Partner (Gold)", logo:"img/partners/confirmed/parul-university.png", url:"https://www.paruluniversity.ac.in/"},
     {id:"pes", name:"PES University", category:"Education Partner", logo:"img/partners/confirmed/pes-university.png", url:"https://pes.edu/"},
     {id:"polaris", name:"Polaris School of Technology", category:"Knowledge Partner (Gold)", logo:"img/partners/confirmed/polaris-school.png", url:"https://polariscampus.com/"},
+    {id:"presidency", name:"Presidency University", category:"University Partner", logo:"img/partners/confirmed/presidency-university.png", url:"https://presidencyuniversity.in/"},
     {id:"quad", name:"Quad AI", category:"New-Age Education Partner", logo:"img/partners/confirmed/quad-ai.png", url:"https://www.quadcse.com/"},
+    {id:"rism", name:"Ramaiah Institute of Science and Management", category:"Knowledge Partner (Gold)", logo:"img/partners/confirmed/rism.png", url:"https://rism.org.in/", light:true},
     {id:"ramaiah", name:"Ramaiah University", category:"University Partner", logo:"img/partners/confirmed/ramaiah-university.jpg", url:"https://www.msruas.ac.in/"},
     {id:"reva", name:"REVA University", category:"University Partner", logo:"img/partners/confirmed/reva-university.png", url:"https://www.reva.edu.in/"},
     {id:"rv", name:"RV University", category:"Website sponsor", logo:"rv-university-logo.png", url:"https://rvu.edu.in/"},
+    {id:"sanjay-saraf", name:"Sanjay Saraf Educational Institute", category:"Knowledge Partner (Silver)", logo:"img/partners/confirmed/sanjay-saraf.png", url:"https://www.ssei.co.in/"},
     {id:"sapthagiri", name:"Sapthagiri NPS University", category:"Presenting Partner", logo:"img/partners/confirmed/sapthagiri-nps-university.png", url:"https://www.snpsu.edu.in/"},
     {id:"sheshadripuram", name:"Sheshadripuram", category:"Stall Partner", logo:"img/partners/confirmed/sheshadripuram.png", url:"https://www.set.edu.in/"},
-    {id:"tc-global", name:"TC Global", category:"Stall Partner", logo:"img/partners/confirmed/tc-global.png", url:"https://www.thechopras.com/"}
+    {id:"shiv-nadar", name:"Shiv Nadar University Chennai", category:"Stall Partner", logo:"img/partners/confirmed/shiv-nadar-chennai.png", url:"https://www.snuchennai.edu.in/"},
+    {id:"tc-global", name:"TC Global", category:"Stall Partner", logo:"img/partners/confirmed/tc-global.png", url:"https://www.thechopras.com/"},
+    {id:"trisha", name:"Trisha Group of Institutions", category:"Stall Partner", logo:"img/partners/confirmed/trisha.jpg", url:"https://trishaedu.com/"},
+    {id:"uid", name:"UID", category:"Stall Partner", logo:"img/partners/confirmed/uid.png", url:"https://uid.edu.in/"},
+    {id:"upgrad", name:"upGrad School of Technology", category:"Knowledge Partner (Gold)", logo:"img/partners/confirmed/upgrad-sot.png", url:"https://sot.upgrad.com/?utm_source=referral&utm_medium=career_utsav_website&utm_campaign=career_utsav_dec2026"},
+    {id:"v-techno", name:"V Techno", category:"Stall Partner", logo:"img/partners/confirmed/v-techno.png", url:"https://vtechnogroup.com/"},
+    {id:"vk5", name:"Vasudhaiva Kutumbakam Ki Oar 5.0", category:"Stall Partner", logo:"img/partners/confirmed/vk5.png", url:"https://vk.jyot.in/vk5/register"},
+    {id:"vit", name:"VIT University", category:"University Partner", logo:"img/partners/confirmed/vit.jpg", url:"https://vit.ac.in/"}
   ];
   var track = document.getElementById("universityPartnerTrack");
   if(!track) return;
   function chip(partner, hidden){
     var wrap = document.createElement("div");
-    wrap.className = "partner-chip";
+    wrap.className = "partner-chip" + (partner.light ? " partner-chip--light-logo" : "");
     if(hidden) wrap.setAttribute("aria-hidden", "true");
     var link = document.createElement("a");
     link.className = "partner-logo-link allow-external";
