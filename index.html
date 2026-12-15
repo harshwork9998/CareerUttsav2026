@@ -276,8 +276,8 @@ h1 em, h2 em, h3 em, .cta-line em{ font-style:normal; color:var(--red); }
   position:relative;
   min-height:100vh;
   display:flex; flex-direction:column; justify-content:flex-start;
-  gap:20px;
-  padding:168px 0 0;
+  gap:10px;
+  padding:148px 0 0;
   background-color:var(--cream);
   background-image:var(--doodle);
   background-repeat:repeat;
@@ -292,15 +292,166 @@ h1 em, h2 em, h3 em, .cta-line em{ font-style:normal; color:var(--red); }
 }
 
 .hero-grid{
-  display:grid; grid-template-columns:1.15fr 0.85fr; gap:40px; align-items:center;
+  display:grid; grid-template-columns:1.15fr 0.85fr; gap:18px 36px; align-items:center;
   position:relative; z-index:2;
   flex:1;
   align-content:center;
   min-height:0;
 }
+.hero-partner-card{
+  grid-column:1 / -1;
+  position:relative;
+  z-index:2;
+  background:#fff;
+  border:1px solid rgba(20,18,26,0.08);
+  border-radius:24px;
+  box-shadow:0 22px 50px -28px rgba(20,18,26,0.35);
+  overflow:hidden;
+  max-width:100%;
+  margin-bottom:18px;
+}
+.hero-partner-featured{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:18px;
+  padding:16px 28px 14px;
+}
+.hero-partner-tier{
+  flex:1 1 0;
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:8px;
+  text-align:center;
+}
+.hero-partner-tier--presenting{ flex:1.45 1 0; }
+.hero-partner-tier--co{ flex:1.1 1 0; }
+.hero-partner-tier--newage{ flex:0.75 1 0; }
+.hero-partner-kicker{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:0.12em;
+  text-transform:uppercase;
+  line-height:1.2;
+}
+.hero-partner-kicker i{
+  width:8px;
+  height:8px;
+  border-radius:50%;
+  flex:none;
+}
+.hero-partner-tier--presenting .hero-partner-kicker{ color:#B82A20; font-size:13px; }
+.hero-partner-tier--presenting .hero-partner-kicker i{ background:#E5372B; }
+.hero-partner-tier--co .hero-partner-kicker{ color:#1E3FE0; font-size:11px; font-weight:700; }
+.hero-partner-tier--co .hero-partner-kicker i{ width:7px; height:7px; background:#1E3FE0; }
+.hero-partner-tier--newage .hero-partner-kicker{ color:#157A4B; font-size:11px; font-weight:700; }
+.hero-partner-tier--newage .hero-partner-kicker i{ width:7px; height:7px; background:#1F9E63; }
+.hero-partner-logos{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:28px;
+  min-width:0;
+  max-width:100%;
+}
+.hero-partner-logos a{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  line-height:0;
+}
+.hero-partner-logos img{
+  width:auto;
+  height:auto;
+  max-width:100%;
+  object-fit:contain;
+  object-position:center;
+  display:block;
+  mix-blend-mode:multiply;
+}
+.hero-partner-tier--presenting img{ height:86px; }
+.hero-partner-tier--co img.is-dsu{ height:46px; }
+.hero-partner-tier--co img.is-rv{ height:54px; }
+.hero-partner-tier--newage img{ height:30px; }
+.hero-partner-rule{
+  width:1px;
+  height:108px;
+  background:rgba(20,18,26,0.10);
+  flex:none;
+}
+.hero-partner-strips{
+  border-top:1px solid rgba(20,18,26,0.08);
+  background:#FBFAF3;
+  padding:8px 0 10px;
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+}
+.hero-partner-strip-label{
+  margin:0;
+  text-align:center;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:0.14em;
+  text-transform:uppercase;
+  color:#5A5662;
+}
+.hero-partner-card .partner-marquee{ margin-top:6px; }
+.hero-partner-card .partner-chip--tile{
+  width:124px;
+  height:48px;
+  padding:5px 8px;
+  background:#fff;
+  border:1px solid rgba(20,18,26,0.08);
+  border-radius:12px;
+  box-sizing:border-box;
+}
+.hero-partner-card .partner-chip--tile img{
+  width:auto;
+  height:auto;
+  max-width:100%;
+  max-height:34px;
+  object-fit:contain;
+  mix-blend-mode:multiply;
+}
+.hero-partner-card .hero-partner-marquee--gold .partner-chip--tile{
+  width:220px;
+  height:88px;
+  padding:8px 12px;
+}
+.hero-partner-card .hero-partner-marquee--gold .partner-chip--tile img{
+  height:66px;
+  max-height:66px;
+}
+.hero-partner-card .hero-partner-marquee--other .partner-chip--tile{
+  width:150px;
+  height:54px;
+  padding:6px 10px;
+}
+.hero-partner-card .hero-partner-marquee--other .partner-chip--tile img{
+  height:36px;
+  max-height:36px;
+}
+.hero-partner-marquee--other .partner-marquee-track{
+  animation-direction:reverse;
+}
+.hero-partner-card .partner-chip--light-logo{
+  background:#1B2432;
+}
+.hero-partner-card .partner-chip--light-logo img{ mix-blend-mode:normal; }
+@media (prefers-reduced-motion: reduce){
+  .hero-partner-card .partner-marquee-track,
+  #regOverlay .reg-partner-marquee .partner-marquee-track{ animation:none; }
+}
 .hero-copy h1{
-  font-size:clamp(44px, 6.4vw, 92px);
-  margin:12px 0 22px;
+  font-size:clamp(40px, 5.2vw, 72px);
+  margin:4px 0 12px;
   letter-spacing:-0.02em;
   line-height:0.92;
 }
@@ -319,7 +470,7 @@ h1 em, h2 em, h3 em, .cta-line em{ font-style:normal; color:var(--red); }
   font-weight:500;
   color:var(--ink-soft);
   line-height:1.45;
-  margin:0 0 22px;
+  margin:0 0 12px;
   max-width:36em;
 }
 .hero-deck-line{
@@ -337,7 +488,7 @@ h1 em, h2 em, h3 em, .cta-line em{ font-style:normal; color:var(--red); }
   flex-wrap:wrap;
   align-items:center;
   gap:12px 28px;
-  margin-bottom:32px;
+  margin-bottom:16px;
 }
 .hero-meta-item{
   display:inline-flex;
@@ -362,7 +513,7 @@ h1 em, h2 em, h3 em, .cta-line em{ font-style:normal; color:var(--red); }
   flex-direction:column;
   align-items:flex-start;
   gap:10px;
-  margin-bottom:20px;
+  margin-bottom:0;
 }
 .hero-cta-note{
   margin:0;
@@ -378,7 +529,7 @@ h1 em, h2 em, h3 em, .cta-line em{ font-style:normal; color:var(--red); }
   background:var(--ink);
   color:#fff;
   border-radius:26px;
-  padding:36px 36px 30px;
+  padding:26px 28px 22px;
   box-shadow:var(--shadow-soft);
   transform:rotate(4deg);
   transition:transform .5s var(--ease);
@@ -400,22 +551,22 @@ h1 em, h2 em, h3 em, .cta-line em{ font-style:normal; color:var(--red); }
   padding:6px 11px; border-radius:100px; text-transform:uppercase;
 }
 .pass-title{ font-family:var(--font-display); font-size:30px; line-height:1.05; margin-bottom:6px; white-space:nowrap; }
-.pass-sub{ font-size:14px; color:rgba(255,255,255,0.6); margin-bottom:24px; white-space:nowrap; }
+.pass-sub{ font-size:14px; color:rgba(255,255,255,0.6); margin-bottom:14px; white-space:nowrap; }
 .pass-divider{
-  position:relative; height:0; border-top:2px dashed rgba(255,255,255,0.25); margin:0 -36px 22px;
+  position:relative; height:0; border-top:2px dashed rgba(255,255,255,0.25); margin:0 -28px 16px;
 }
 .pass-divider::before, .pass-divider::after{
   content:''; position:absolute; top:-11px; width:22px; height:22px; background:var(--paper); border-radius:50%;
 }
 .pass-divider::before{ left:-11px; }
 .pass-divider::after{ right:-11px; }
-.pass-fields{ display:grid; grid-template-columns:1fr 1fr; column-gap:32px; row-gap:18px; }
+.pass-fields{ display:grid; grid-template-columns:1fr 1fr; column-gap:32px; row-gap:12px; }
 .pass-row{ display:contents; }
 .pass-field{ flex:1; }
 .pass-field .k{ font-size:10.5px; text-transform:uppercase; letter-spacing:.1em; color:rgba(255,255,255,0.5); font-weight:700; margin-bottom:4px; white-space:nowrap; }
 .pass-field .v{ font-family:var(--font-display); font-size:18px; white-space:nowrap; }
 .pass-barcode{
-  margin-top:26px; height:34px;
+  margin-top:16px; height:28px;
   background:repeating-linear-gradient(90deg, #fff 0 2px, transparent 2px 5px, #fff 5px 6px, transparent 6px 10px);
   opacity:.75;
 }
@@ -1480,18 +1631,19 @@ h1 em, h2 em, h3 em, .cta-line em{ font-style:normal; color:var(--red); }
   width:100%;
   max-width:100%;
   margin:0 auto;
-  aspect-ratio:1600 / 1577;
+  aspect-ratio:3360 / 3746;
 }
 .seminar-schedule-picture img{
   width:100%;
   height:auto;
   display:block;
   max-width:100%;
+  object-fit:contain;
 }
 @media (max-width:640px){
   #seminar-schedule{ padding:40px 0 56px; }
   .seminar-schedule-picture{
-    aspect-ratio:1173 / 4800;
+    aspect-ratio:1320 / 5658;
   }
 }
 
@@ -3556,6 +3708,8 @@ select.reg-input{
   grid-template-columns:1fr;
   grid-template-rows:auto auto auto;
   max-height:92vh;
+  overflow-x:hidden;
+  overflow-y:auto;
 }
 #regOverlay .reg-partners-col{
   display:flex;
@@ -3599,9 +3753,15 @@ select.reg-input{
 #regOverlay .reg-partners-marquee--inline .partner-chip{
   padding:5px 8px;
 }
+#regOverlay .reg-partners-marquee--inline .partner-chip--tile{
+  width:96px;
+  height:36px;
+}
 #regOverlay .reg-partners-marquee--inline .partner-chip img{
-  width:92px;
-  height:34px;
+  width:auto;
+  height:auto;
+  max-width:100%;
+  max-height:24px;
 }
 #regOverlay .reg-partners-marquee-label{
   font-size:10.5px;
@@ -3629,10 +3789,53 @@ select.reg-input{
   border:1px solid rgba(20,18,26,0.06);
   box-shadow:0 4px 14px -10px rgba(20,18,26,0.18);
 }
+#regOverlay .reg-partner-marquee .partner-chip--tile{
+  width:104px;
+  height:40px;
+  padding:6px 8px;
+  box-sizing:border-box;
+}
 #regOverlay .reg-partner-marquee .partner-chip img{
-  width:108px;
-  height:38px;
+  width:auto;
+  height:auto;
+  max-width:100%;
+  max-height:28px;
   mix-blend-mode:multiply;
+}
+#regOverlay .reg-partner-marquee--gold .partner-chip--tile{
+  width:190px;
+  height:74px;
+}
+#regOverlay .reg-partner-marquee--gold .partner-chip img{
+  height:54px;
+  max-height:54px;
+}
+#regOverlay .reg-partner-marquee--other .partner-chip--tile{
+  width:132px;
+  height:50px;
+}
+#regOverlay .reg-partner-marquee--other .partner-chip img{
+  height:32px;
+  max-height:32px;
+}
+#regOverlay .reg-partner-marquee--other .partner-marquee-track{
+  animation-direction:reverse;
+}
+#regOverlay .reg-partners-marquee--inline .reg-partner-marquee--gold .partner-chip--tile{
+  width:168px;
+  height:64px;
+}
+#regOverlay .reg-partners-marquee--inline .reg-partner-marquee--gold .partner-chip img{
+  height:46px;
+  max-height:46px;
+}
+#regOverlay .reg-partners-marquee--inline .reg-partner-marquee--other .partner-chip--tile{
+  width:122px;
+  height:46px;
+}
+#regOverlay .reg-partners-marquee--inline .reg-partner-marquee--other .partner-chip img{
+  height:30px;
+  max-height:30px;
 }
 #regOverlay .reg-partner-marquee .partner-chip.partner-chip--light-logo{
   background:#1B2432;
@@ -3755,13 +3958,18 @@ select.reg-input{
 /* 1. Presenting - most prominent */
 #regOverlay .reg-card--split .partners-card--lead{
   padding:16px 18px 18px;
+  border:2px solid #E5372B;
 }
 #regOverlay .reg-card--split .partners-card--lead .partners-logo-tile{
-  height:68px;
+  height:82px;
 }
 /* 2. Co-Presenting - full width, next */
 #regOverlay .reg-card--split .partners-card--co{
   padding:14px 16px;
+  border:2px solid #1E3FE0;
+}
+#regOverlay .reg-card--split .partners-tier + .partners-card--co{
+  border-top:2px solid #1E3FE0;
 }
 #regOverlay .reg-card--split .partners-card--co .partners-logo-grid--duo{
   max-width:360px;
@@ -3769,8 +3977,22 @@ select.reg-input{
   grid-template-columns:repeat(2, minmax(0, 1fr));
 }
 #regOverlay .reg-card--split .partners-card--co .partners-logo-tile{
-  height:56px;
+  height:52px;
 }
+#regOverlay .reg-card--split .partners-card--co .partners-logo-tile.is-dsu{ height:46px; }
+#regOverlay .reg-card--split .partners-card--co .partners-logo-tile.is-rv{ height:54px; }
+#regOverlay .reg-card--split .partners-card--newage{
+  border:2px solid #1F9E63;
+}
+#regOverlay .reg-card--split .partners-tier + .partners-card--newage{
+  border-top:2px solid #1F9E63;
+}
+#regOverlay .reg-card--split .partners-card--newage .partners-logo-tile{
+  height:32px;
+}
+#regOverlay .reg-card--split .partners-card--lead .partners-tier-label{ color:#B82A20; }
+#regOverlay .reg-card--split .partners-card--co .partners-tier-label{ color:#1E3FE0; }
+#regOverlay .reg-card--split .partners-card--newage .partners-tier-label{ color:#157A4B; }
 /* Supporting titled partners - quieter */
 #regOverlay .reg-card--split .partners-card--support{
   padding:10px 12px;
@@ -3995,6 +4217,12 @@ select.reg-input{
 @media (max-width:899px){
   #regOverlay .reg-card--split{
     overflow-y:auto;
+  }
+  #regOverlay .reg-head{
+    position:sticky;
+    top:0;
+    z-index:3;
+    background:var(--paper);
   }
   #regOverlay .reg-card--split .reg-main{
     max-height:none;
@@ -4383,10 +4611,62 @@ footer{
   }
   .hero-grid{
     grid-template-columns: 1fr;
-    gap: 22px;
+    gap: 18px;
     align-items: start;
     width: 100%;
     max-width: 100%;
+  }
+  .hero-copy{ order:1; }
+  .hero-partner-card{ order:2; }
+  .pass-card{ order:3; }
+  .hero-partner-card{
+    border-radius:20px;
+    box-shadow:0 18px 40px -22px rgba(20,18,26,0.3);
+    margin-bottom:0;
+  }
+  .hero-partner-featured{
+    flex-direction:column;
+    align-items:center;
+    gap:16px;
+    padding:18px 0 0;
+  }
+  .hero-partner-rule{
+    width:calc(100% - 36px);
+    height:1px;
+  }
+  .hero-partner-tier--presenting,
+  .hero-partner-tier--co,
+  .hero-partner-tier--newage{ flex:none; width:100%; }
+  .hero-partner-tier--newage{ padding-bottom:16px; }
+  .hero-partner-tier--presenting img{
+    width:min(330px, 92%);
+    height:auto;
+  }
+  .hero-partner-tier--co .hero-partner-logos{ gap:20px; }
+  .hero-partner-tier--co img.is-dsu{ height:40px; }
+  .hero-partner-tier--co img.is-rv{ height:48px; }
+  .hero-partner-tier--newage img{ height:28px; }
+  .hero-partner-strips{
+    align-self:stretch;
+    padding:12px 0 14px;
+    gap:10px;
+  }
+  .hero-partner-strip-label{ font-size:10px; }
+  .hero-partner-card .hero-partner-marquee--gold .partner-chip--tile{
+    width:190px;
+    height:76px;
+  }
+  .hero-partner-card .hero-partner-marquee--gold .partner-chip--tile img{
+    height:54px;
+    max-height:54px;
+  }
+  .hero-partner-card .hero-partner-marquee--other .partner-chip--tile{
+    width:136px;
+    height:52px;
+  }
+  .hero-partner-card .hero-partner-marquee--other .partner-chip--tile img{
+    height:32px;
+    max-height:32px;
   }
   .hero-copy{
     max-width: 100%;
@@ -4764,10 +5044,10 @@ footer{
     text-wrap: balance;
   }
   #experience .section-head h2{
-    font-size: clamp(15px, 4.15vw, 30px);
+    font-size: clamp(22px, 6.4vw, 30px);
     letter-spacing: -0.03em;
-    text-wrap: nowrap;
-    white-space: nowrap;
+    text-wrap: balance;
+    white-space: normal;
   }
   .section-head h2 br,
   .section-head p br{
@@ -5865,6 +6145,39 @@ footer{
       </div>
       <div class="pass-barcode"></div>
     </div>
+
+    <div class="hero-partner-card" id="heroPartnerCard">
+      <div class="hero-partner-featured">
+        <div class="hero-partner-tier hero-partner-tier--presenting">
+          <span class="hero-partner-kicker"><i aria-hidden="true"></i>Presenting Partner</span>
+          <div class="hero-partner-logos" id="heroTierPresenting"></div>
+        </div>
+        <span class="hero-partner-rule" aria-hidden="true"></span>
+        <div class="hero-partner-tier hero-partner-tier--co">
+          <span class="hero-partner-kicker"><i aria-hidden="true"></i>Co-Presenting Partners</span>
+          <div class="hero-partner-logos" id="heroTierCo"></div>
+        </div>
+        <span class="hero-partner-rule" aria-hidden="true"></span>
+        <div class="hero-partner-tier hero-partner-tier--newage">
+          <span class="hero-partner-kicker"><i aria-hidden="true"></i>New-Age Education Partner</span>
+          <div class="hero-partner-logos" id="heroTierNewAge"></div>
+        </div>
+      </div>
+      <div class="hero-partner-strips">
+        <div class="hero-partner-strip">
+          <p class="hero-partner-strip-label">University &amp; Knowledge Partners (Gold)</p>
+          <div class="partner-marquee hero-partner-marquee--gold" aria-label="University and Knowledge Partners (Gold)">
+            <div class="partner-marquee-track" id="heroGoldTrack"></div>
+          </div>
+        </div>
+        <div class="hero-partner-strip">
+          <p class="hero-partner-strip-label">Our Other Partners</p>
+          <div class="partner-marquee hero-partner-marquee--other" aria-label="Our other partners">
+            <div class="partner-marquee-track" id="heroOtherTrack"></div>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
 
   <div class="hero-marquee" aria-label="India's Leading Career Discovery Platform">
@@ -6168,16 +6481,16 @@ footer{
       <picture class="seminar-schedule-picture">
         <source
           media="(max-width: 640px)"
-          srcset="img/career-uttsav-2026-seminar-schedule-mobile-original-3x.png"
+          srcset="img/Career-Uttsav-Seminars-mobile.png"
           type="image/png"
-          width="1173"
-          height="4800">
+          width="1320"
+          height="5658">
         <img
           id="seminar-schedule-art"
-          src="img/career-uttsav-2026-seminar-schedule-desktop-source.png"
-          alt="Career Uttsav Bengaluru 2026 seminar and panel discussion schedule for 19 and 20 December, listing session titles, timings, and halls Audi 1 and Audi 2."
-          width="1600"
-          height="1577"
+          src="img/Career-Uttsav-Seminars-desktop.png"
+          alt="Career Uttsav Bengaluru 2026 seminar and panel discussion schedule for 19 and 20 December, with Presenting Partner Sapthagiri NPS University and Co-Presenting Partners Dayananda Sagar University and RV University, listing session titles, timings, and halls Audi 1 and Audi 2."
+          width="3360"
+          height="3746"
           loading="lazy"
           decoding="async">
       </picture>
@@ -6410,74 +6723,6 @@ footer{
 </section>
 
 <!-- ============================================================
-     MENTORS / SPEAKERS
-     ============================================================ -->
-<section class="section section-tight" id="mentors">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <h2>Voices that have taken the <em>Career Uttsav Stage</em></h2>
-      <p>India’s leading educators, career coaches, and industry experts who have inspired students at Career Uttsav.</p>
-    </div>
-    <div class="mentor-grid reveal-stagger">
-      <article class="mentor-card">
-        <div class="mentor-photo">
-          <img src="speakers/chetan-bhagat.png" alt="Chetan Bhagat">
-        </div>
-        <div class="mentor-info">
-          <div class="mentor-name">Chetan Bhagat</div>
-          <div class="mentor-role">Bestselling Author, IIT-IIM Alumnus</div>
-        </div>
-      </article>
-      <article class="mentor-card">
-        <div class="mentor-photo">
-          <img src="speakers/gaur-gopal-das.png" alt="Gaur Gopal Das">
-        </div>
-        <div class="mentor-info">
-          <div class="mentor-name">Gaur Gopal Das</div>
-          <div class="mentor-role">Monk &amp; Motivational Speaker</div>
-        </div>
-      </article>
-      <article class="mentor-card">
-        <div class="mentor-photo">
-          <img src="sameer-bansal.png" alt="Sameer Bansal">
-        </div>
-        <div class="mentor-info">
-          <div class="mentor-name">Sameer Bansal</div>
-          <div class="mentor-role">MD &amp; CEO, Bansal Classes</div>
-        </div>
-      </article>
-      <article class="mentor-card">
-        <div class="mentor-photo">
-          <img src="naveen-maheswari.png" alt="Naveen Maheswari">
-        </div>
-        <div class="mentor-info">
-          <div class="mentor-name">Naveen Maheswari</div>
-          <div class="mentor-role">Director, ALLEN Career Institute</div>
-        </div>
-      </article>
-      <article class="mentor-card">
-        <div class="mentor-photo">
-          <img src="kautilya-pandit.png" alt="Kautilya Pandit">
-        </div>
-        <div class="mentor-info">
-          <div class="mentor-name">Kautilya Pandit</div>
-          <div class="mentor-role">Child Prodigy, "Google Boy"</div>
-        </div>
-      </article>
-      <article class="mentor-card mentor-card--surya">
-        <div class="mentor-photo">
-          <img src="surya-prakash.png" alt="Surya Prakash Mahapatra">
-        </div>
-        <div class="mentor-info">
-          <div class="mentor-name">Surya Prakash Mahapatra</div>
-          <div class="mentor-role">Head of Talent Skilling, Wipro</div>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
      GALLERY
      ============================================================ -->
 <section class="section" id="gallery">
@@ -6499,20 +6744,6 @@ footer{
   </div>
 </section>
 
-<!-- ============================================================
-     UNIVERSITIES LOGO WALL
-     ============================================================ -->
-<section class="section" id="universities">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <h2>Meet Universities. <em>Ask Everything.</em></h2>
-      <p>Get clear answers on courses, fees, scholarships, admissions, placements and campus life.</p>
-    </div>
-    <div class="partner-marquee reveal" aria-label="Partner universities">
-      <div class="partner-marquee-track" id="universityPartnerTrack"></div>
-    </div>
-  </div>
-</section>
 <script>
 (function(){
   var partners = [
@@ -6567,11 +6798,31 @@ footer{
     {id:"vit", name:"VIT University", category:"University Partner", logo:"img/partners/confirmed/vit.jpg", url:"https://vit.ac.in/"},
     {id:"vymak", name:"Vymak Group of Institutions", category:"Stall Partner", logo:"img/partners/confirmed/vymak-group.png", url:"https://www.vymak.ac.in"}
   ];
-  var track = document.getElementById("universityPartnerTrack");
-  if(!track) return;
+  function byIds(ids){
+    return ids.map(function(id){
+      for(var i = 0; i < partners.length; i++){
+        if(partners[i].id === id) return partners[i];
+      }
+      return null;
+    }).filter(Boolean);
+  }
+  var presenting = partners.filter(function(partner){ return partner.category === "Presenting Partner"; });
+  var copresenting = byIds(["dsu", "rv"]);
+  var newAge = partners.filter(function(partner){ return partner.category === "New-Age Education Partner"; });
+  var featuredIds = {};
+  presenting.concat(copresenting, newAge).forEach(function(partner){ featuredIds[partner.id] = true; });
+  var gold = partners.filter(function(partner){
+    return !featuredIds[partner.id] && (partner.category === "University Partner" || partner.category === "Knowledge Partner (Gold)");
+  });
+  var goldIds = {};
+  gold.forEach(function(partner){ goldIds[partner.id] = true; });
+  var others = partners.filter(function(partner){
+    return !featuredIds[partner.id] && !goldIds[partner.id];
+  });
+
   function chip(partner, hidden){
     var wrap = document.createElement("div");
-    wrap.className = "partner-chip" + (partner.light ? " partner-chip--light-logo" : "");
+    wrap.className = "partner-chip partner-chip--tile" + (partner.light ? " partner-chip--light-logo" : "");
     if(hidden) wrap.setAttribute("aria-hidden", "true");
     var link = document.createElement("a");
     link.className = "partner-logo-link allow-external";
@@ -6587,25 +6838,79 @@ footer{
     wrap.appendChild(link);
     return wrap;
   }
-  partners.forEach(function(partner){ track.appendChild(chip(partner, false)); });
-  partners.forEach(function(partner){ track.appendChild(chip(partner, true)); });
-
   function fillTrack(trackEl, list){
     if(!trackEl) return;
     list.forEach(function(partner){ trackEl.appendChild(chip(partner, false)); });
     list.forEach(function(partner){ trackEl.appendChild(chip(partner, true)); });
   }
-  function renderOtherPartners(){
-    var others = partners.filter(function(partner){
-      return partner.id !== "sapthagiri" && partner.id !== "dsu" && partner.id !== "rv";
+  function fillFeatured(el, list, hero){
+    if(!el) return;
+    list.forEach(function(partner){
+      var link = document.createElement("a");
+      link.className = "partner-logo-link allow-external";
+      link.href = partner.url;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.setAttribute("aria-label", "Visit " + partner.name + " website");
+      var img = document.createElement("img");
+      img.src = partner.logo;
+      img.alt = partner.name;
+      img.className = "is-" + partner.id;
+      link.appendChild(img);
+      if(hero){
+        el.appendChild(link);
+      }else{
+        var tile = document.createElement("div");
+        tile.className = "partners-logo-tile is-" + partner.id;
+        tile.appendChild(link);
+        el.appendChild(tile);
+      }
     });
-    var mid = Math.ceil(others.length / 2);
-    fillTrack(document.getElementById("regOtherPartnersRowA"), others.slice(0, mid));
-    fillTrack(document.getElementById("regOtherPartnersRowB"), others.slice(mid));
-    fillTrack(document.getElementById("regOtherPartnersStrip"), others);
   }
-  if(document.readyState === "loading") document.addEventListener("DOMContentLoaded", renderOtherPartners);
-  else renderOtherPartners();
+  var MARQUEE_PX_PER_SEC = 96;
+  function applyMarqueeSpeed(trackEl){
+    if(!trackEl) return;
+    var half = trackEl.scrollWidth / 2;
+    var distance = half;
+    if(distance < 1){
+      var sample = trackEl.querySelector(".partner-chip");
+      var chipW = sample && sample.offsetWidth ? sample.offsetWidth : (trackEl.id.indexOf("Inline") !== -1 ? 96 : trackEl.id.indexOf("reg") === 0 ? 104 : 124);
+      var styles = window.getComputedStyle(trackEl);
+      var gap = parseFloat(styles.columnGap || styles.gap) || 12;
+      var count = trackEl.querySelectorAll(".partner-chip").length / 2;
+      distance = count * (chipW + gap);
+    }
+    if(distance < 1) return;
+    trackEl.style.animationDuration = (distance / MARQUEE_PX_PER_SEC) + "s";
+  }
+  function applyAllMarqueeSpeeds(){
+    ["heroGoldTrack", "heroOtherTrack", "regGoldStrip", "regOtherStrip", "regGoldInline", "regOtherInline"].forEach(function(id){
+      applyMarqueeSpeed(document.getElementById(id));
+    });
+  }
+  window.__cuApplyPartnerMarqueeSpeed = applyAllMarqueeSpeeds;
+  function renderPartnerGroups(){
+    fillFeatured(document.getElementById("heroTierPresenting"), presenting, true);
+    fillFeatured(document.getElementById("heroTierCo"), copresenting, true);
+    fillFeatured(document.getElementById("heroTierNewAge"), newAge, true);
+    fillFeatured(document.getElementById("regTierPresenting"), presenting, false);
+    fillFeatured(document.getElementById("regTierCo"), copresenting, false);
+    fillFeatured(document.getElementById("regTierNewAge"), newAge, false);
+    ["heroGoldTrack", "regGoldStrip", "regGoldInline"].forEach(function(id){
+      fillTrack(document.getElementById(id), gold);
+    });
+    ["heroOtherTrack", "regOtherStrip", "regOtherInline"].forEach(function(id){
+      fillTrack(document.getElementById(id), others);
+    });
+    var legacy = document.getElementById("universityPartnerTrack");
+    if(legacy){
+      partners.forEach(function(partner){ legacy.appendChild(chip(partner, false)); });
+      partners.forEach(function(partner){ legacy.appendChild(chip(partner, true)); });
+    }
+    requestAnimationFrame(applyAllMarqueeSpeeds);
+  }
+  if(document.readyState === "loading") document.addEventListener("DOMContentLoaded", renderPartnerGroups);
+  else renderPartnerGroups();
 })();
 </script>
 
@@ -7129,51 +7434,43 @@ footer{
         <!-- 1. Presenting -->
         <div class="partners-tier partners-tier--t1 partners-card partners-card--lead" id="tier-presenting">
           <span class="partners-tier-label">Presenting Partner</span>
-          <div class="partners-logo-grid">
-            <div class="partners-logo-tile">
-              <a class="partner-logo-link allow-external" href="https://www.snpsu.edu.in" target="_blank" rel="noopener noreferrer" aria-label="Visit Sapthagiri NPS University website">
-                <img src="img/partners/confirmed/sapthagiri-nps-university.png" alt="Sapthagiri NPS University">
-              </a>
-            </div>
-          </div>
+          <div class="partners-logo-grid" id="regTierPresenting"></div>
         </div>
 
         <!-- 2. Co-Presenting -->
         <div class="partners-tier partners-tier--t2 partners-card partners-card--co" id="tier-copresenting">
           <span class="partners-tier-label">Co-Presenting Partners</span>
-          <div class="partners-logo-grid partners-logo-grid--duo">
-            <div class="partners-logo-tile">
-              <a class="partner-logo-link allow-external" href="https://dsu.edu.in/" target="_blank" rel="noopener noreferrer" aria-label="Visit Dayananda Sagar University website">
-                <img src="dsu-logo.png" alt="Dayananda Sagar University">
-              </a>
-            </div>
-            <div class="partners-logo-tile">
-              <a class="partner-logo-link allow-external" href="https://rvu.edu.in/" target="_blank" rel="noopener noreferrer" aria-label="Visit RV University website">
-                <img src="rv-university-logo.png" alt="RV University">
-              </a>
-            </div>
-          </div>
+          <div class="partners-logo-grid partners-logo-grid--duo" id="regTierCo"></div>
+        </div>
+
+        <!-- 3. New-Age Education Partner -->
+        <div class="partners-tier partners-card partners-card--newage" id="tier-newage">
+          <span class="partners-tier-label">New-Age Education Partner</span>
+          <div class="partners-logo-grid" id="regTierNewAge"></div>
         </div>
       </div>
     </aside>
 
     <div class="reg-partners-marquee reg-partners-marquee--inline" aria-label="More event partners">
-      <p class="reg-partners-marquee-label">Our other partners</p>
-      <div class="reg-partner-marquee-dual">
-        <div class="partner-marquee reg-partner-marquee">
-          <div class="partner-marquee-track" id="regOtherPartnersRowA"></div>
-        </div>
-        <div class="partner-marquee reg-partner-marquee reg-partner-marquee--reverse">
-          <div class="partner-marquee-track" id="regOtherPartnersRowB"></div>
-        </div>
+      <p class="reg-partners-marquee-label">University &amp; Knowledge Partners (Gold)</p>
+      <div class="partner-marquee reg-partner-marquee reg-partner-marquee--gold">
+        <div class="partner-marquee-track" id="regGoldInline"></div>
+      </div>
+      <p class="reg-partners-marquee-label">Our Other Partners</p>
+      <div class="partner-marquee reg-partner-marquee reg-partner-marquee--other">
+        <div class="partner-marquee-track" id="regOtherInline"></div>
       </div>
     </div>
     </div><!-- /.reg-partners-col -->
 
     <div class="reg-partners-marquee reg-partners-marquee--strip" aria-label="More event partners">
-      <p class="reg-partners-marquee-label">Our other partners</p>
-      <div class="partner-marquee reg-partner-marquee">
-        <div class="partner-marquee-track" id="regOtherPartnersStrip"></div>
+      <p class="reg-partners-marquee-label">University &amp; Knowledge Partners (Gold)</p>
+      <div class="partner-marquee reg-partner-marquee reg-partner-marquee--gold">
+        <div class="partner-marquee-track" id="regGoldStrip"></div>
+      </div>
+      <p class="reg-partners-marquee-label">Our Other Partners</p>
+      <div class="partner-marquee reg-partner-marquee reg-partner-marquee--other">
+        <div class="partner-marquee-track" id="regOtherStrip"></div>
       </div>
     </div>
 
@@ -8209,6 +8506,7 @@ var CU_ADMIN_API = (
     renderStep();
     var partnersBody = document.getElementById('regPartnersBody');
     if(partnersBody) partnersBody.scrollTop = 0;
+    if(window.__cuApplyPartnerMarqueeSpeed) requestAnimationFrame(window.__cuApplyPartnerMarqueeSpeed);
   }
   function getRegSocialFocusable(){
     if(!regSocialCard) return [];
